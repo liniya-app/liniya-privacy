@@ -1,4 +1,4 @@
-  Effective Date: January 2025                              
+  Effective Date: February 2026                              
                                                                                                                                 
   LINIYA ("the App") is developed by LINIYA.                                                                                    
 
